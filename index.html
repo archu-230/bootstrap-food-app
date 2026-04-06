@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iDeliver - Food Delivery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+  
+  <div class="container-fluid d-block d-lg-none text-center py-2 bg-light mobile-welcome">
+    <h6 class="mb-0 fw-bold">Hello Archana! <span class="text-primary">WELCOME</span></h6>
+  </div>
+
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="./logo.jpeg" alt="iDeliver Logo" width="50" height="50" class="d-inline-block">
+        <span class="ms-2 fw-bold fs-4">i<span class="text-primary">Deliver</span></span>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <div class="d-flex flex-column flex-lg-row align-items-center w-100 gap-3 mt-3 mt-lg-0">
+          
+          <div class="dropdown">
+            <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+              <i class="bi bi-geo-alt-fill me-2"></i>Coimbatore
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Chennai</a></li>
+              <li><a class="dropdown-item" href="#">Ramnad</a></li>
+              <li><a class="dropdown-item" href="#">Madurai</a></li>
+            </ul>
+          </div>
+
+       
+          <div class="search-container flex-grow-1">
+            <div class="input-group">
+              <span class="input-group-text bg-white border-end-0">
+                <i class="bi bi-search"></i>
+              </span>
+              <input type="search" class="form-control border-start-0" placeholder="Search for restaurants, cuisines...">
+            </div>
+          </div>
+
+         
+          <div class="dropdown">
+            <button class="btn btn-outline-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+              <i class="bi bi-translate me-2"></i>English
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Tamil</a></li>
+              <li><a class="dropdown-item" href="#">Telugu</a></li>
+              <li><a class="dropdown-item" href="#">Hindi</a></li>
+            </ul>
+          </div>
+
+         
+          <div class="d-flex align-items-center gap-3">
+            <a href="#" class="text-dark fs-4 position-relative">
+              <i class="bi bi-basket3"></i>
+              <span class="cart-badge">0</span>
+            </a>
+            <button type="button" class="btn btn-primary">Login</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="main-wrapper">
+    <div class="container-fluid">
+      <div class="row">
+        
+      
+        <div class="col-lg-3 col-md-12 cuisines-sidebar">
+          <div class="cuisines-container">
+            <h5 class="fw-bold mb-3 d-none d-lg-block">Cuisines</h5>
+            
+           
+            <div class="mb-3 d-none d-lg-block">
+              <div class="input-group">
+                <span class="input-group-text bg-white">
+                  <i class="bi bi-search"></i>
+                </span>
+                <input type="search" class="form-control" placeholder="Search Food...">
+              </div>
+            </div>
+
+            <ul class="list-unstyled cuisine-list-desktop">
+              <li>
+                <img src="./juice.jpeg" alt="Beverages">
+                <span>Beverages</span>
+              </li>
+              <li>
+                <img src="./pizza.jpeg" alt="Pizza">
+                <span>Pizza</span>
+              </li>
+              <li>
+                <img src="./fries.jpeg" alt="Chinese">
+                <span>Chinese</span>
+              </li>
+              <li>
+                <img src="./noodles.jpeg" alt="European">
+                <span>European</span>
+              </li>
+              <li>
+                <img src="./piece.jpeg" alt="French">
+                <span>French</span>
+              </li>
+              <li>
+                <img src="./burger.jpeg" alt="Burger">
+                <span>Burger</span>
+              </li>
+              <li>
+                <img src="./roll.jpeg" alt="Lebanese">
+                <span>Lebanese</span>
+              </li>
+              <li>
+                <img src="./samosa.jpeg" alt="Mexican">
+                <span>Mexican</span>
+              </li>
+              <li>
+                <img src="./chicken.jpeg" alt="Salads">
+                <span>Salads</span>
+              </li>
+              <li>
+                <img src="./cookies.jpeg" alt="Thai">
+                <span>Thai</span>
+              </li>
+            </ul>
+
+            <div id="cuisineCarousel" class="carousel slide d-lg-none" data-bs-ride="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="d-flex justify-content-center gap-3 py-3">
+                    <div class="cuisine-item">
+                      <img src="./juice.jpeg" alt="Beverages">
+                      <p>Beverages</p>
+                    </div>
+                    <div class="cuisine-item">
+                      <img src="./pizza.jpeg" alt="Pizza">
+                      <p>Pizza</p>
+                    </div>
+                    <div class="cuisine-item">
+                      <img src="./fries.jpeg" alt="Burger">
+                      <p>Burger</p>
+                    </div>
+                    <div class="cuisine-item">
+                      <img src="./noodles.jpeg" alt="Chinese">
+                      <p>Chinese</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <div class="d-flex justify-content-center gap-3 py-3">
+                    <div class="cuisine-item">
+                      <img src="./cookies.jpeg" alt="Desserts">
+                      <p>Desserts</p>
+                    </div>
+                    <div class="cuisine-item">
+                      <img src="./samosa.jpeg" alt="Mexican">
+                      <p>Mexican</p>
+                    </div>
+                    <div class="cuisine-item">
+                      <img src="./chicken.jpeg" alt="Salads">
+                      <p>Salads</p>
+                    </div>
+                    <div class="cuisine-item">
+                      <img src="./cake.jpeg" alt="Cakes">
+                      <p>Cakes</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#cuisineCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#cuisineCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      
+        <div class="col-lg-9 col-md-12 main-content">
+          
+          <div class="filters-bar d-none d-lg-flex justify-content-between align-items-center mb-4">
+            <nav aria-label="breadcrumb">
+              <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="#" class="text-decoration-none text-dark fw-bold">HOME</a></li>
+                <li class="breadcrumb-item active fw-bold">Restaurants</li>
+              </ol>
+            </nav>
+            <div class="d-flex gap-3">
+              <a href="#" class="filter-link">Sort</a>
+              <a href="#" class="filter-link">Ratings</a>
+              <a href="#" class="filter-link">Cost Per Person</a>
+              <a href="#" class="filter-link">Order Type</a>
+            </div>
+          </div>
+
+        
+          <div id="offersCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              
+              <!-- Slide 1 -->
+              <div class="carousel-item active">
+                <div class="row g-3">
+                  <div class="col-12 col-md-4">
+                    <div class="offer-card">
+                      <img src="./pasta.jpeg" alt="Offer">
+                      <div class="offer-overlay">
+                        <button class="btn btn-success btn-sm mb-2 w-25">OFFER</button>
+                        <h5 class="offer-title">50% off</h5>
+                        <p class="offer-text">Exclusive offer on<br>AI Cuisines<br>ALBERTSONS</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-4 d-none d-md-block">
+                    <div class="offer-card">
+                      <img src="./hhh.jpg" alt="Offer">
+                      <div class="offer-overlay">
+                        <button class="btn btn-success btn-sm mb-2 w-25">OFFER</button>
+                        <h5 class="offer-title">50% off</h5>
+                        <p class="offer-text">Exclusive offer on<br>AI Cuisines<br>ALBERTSONS</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-4 d-none d-md-block">
+                    <div class="offer-card">
+                      <img src="./aaa.jpg" alt="Offer">
+                      <div class="offer-overlay">
+                        <button class="btn btn-success btn-sm mb-2 w-25">OFFER</button>
+                        <h5 class="offer-title">50% off</h5>
+                        <p class="offer-text">Exclusive offer on<br>AI Cuisines<br>ALBERTSONS</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="carousel-item">
+                <div class="row g-3">
+                  <div class="col-12 col-md-4">
+                    <div class="offer-card">
+                      <img src="./jjj.jpg" alt="Offer">
+                      <div class="offer-overlay">
+                        <button class="btn btn-success btn-sm mb-2 w-25">OFFER</button>
+                        <h5 class="offer-title">50% off</h5>
+                        <p class="offer-text">Exclusive offer on<br>AI Cuisines<br>ALBERTSONS</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-4 d-none d-md-block">
+                    <div class="offer-card">
+                      <img src="./bbb.jpg" alt="Offer">
+                      <div class="offer-overlay">
+                        <button class="btn btn-success btn-sm mb-2 w-25">OFFER</button>
+                        <h5 class="offer-title">50% off</h5>
+                        <p class="offer-text">Exclusive offer on<br>AI Cuisines<br>ALBERTSONS</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-4 d-none d-md-block">
+                    <div class="offer-card">
+                      <img src="./ccc.jpg" alt="Offer">
+                      <div class="offer-overlay">
+                        <button class="btn btn-success btn-sm mb-2 w-25">OFFER</button>
+                        <h5 class="offer-title">50% off</h5>
+                        <p class="offer-text">Exclusive offer on<br>AI Cuisines<br>ALBERTSONS</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="carousel-item">
+                <div class="row g-3">
+                  <div class="col-12 col-md-4">
+                    <div class="offer-card">
+                      <img src="./zzz.jpg" alt="Offer">
+                      <div class="offer-overlay">
+                        <button class="btn btn-success btn-sm mb-2 w-25">OFFER</button>
+                        <h5 class="offer-title">50% off</h5>
+                        <p class="offer-text">Exclusive offer on<br>AI Cuisines<br>ALBERTSONS</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-4 d-none d-md-block">
+                    <div class="offer-card">
+                      <img src="./eee.jpg" alt="Offer">
+                      <div class="offer-overlay">
+                        <button class="btn btn-success btn-sm mb-2 w-25">OFFER</button>
+                        <h5 class="offer-title">50% off</h5>
+                        <p class="offer-text">Exclusive offer on<br>AI Cuisines<br>ALBERTSONS</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-4 d-none d-md-block">
+                    <div class="offer-card">
+                      <img src="./ccc.jpg" alt="Offer">
+                      <div class="offer-overlay">
+                        <button class="btn btn-success btn-sm mb-2 w-25">OFFER</button>
+                        <h5 class="offer-title">50% off</h5>
+                        <p class="offer-text">Exclusive offer on<br>AI Cuisines<br>ALBERTSONS</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#offersCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#offersCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+
+          
+          <div class="recommended-section">
+            <h5 class="fw-bold mb-4">Recommended Restaurants</h5>
+            
+            <div class="row g-4">
+              <!-- Restaurant Card 1 -->
+              <div class="col-12 col-sm-6 col-lg-4">
+                <div class="restaurant-card">
+                  <img src="./cake.jpeg" alt="Margherita Pizza">
+                  <div class="restaurant-info">
+                    <p class="dish-name">🍕 Margherita Pizza</p>
+                    <p class="restaurant-name">🏨 Spice Hub</p>
+                    <p class="time">⏰ 12:30 PM</p>
+                    <p class="offer">💸 20% OFF</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Restaurant Card 2 -->
+              <div class="col-12 col-sm-6 col-lg-4">
+                <div class="restaurant-card">
+                  <img src="./fry.jpeg" alt="Classic Chicken Burger">
+                  <div class="restaurant-info">
+                    <p class="dish-name">🍔 Classic Chicken Burger</p>
+                    <p class="restaurant-name">🏨 Grill Point</p>
+                    <p class="time">⏰ 1:15 PM</p>
+                    <p class="offer">💸 Buy 1 Get 1</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Restaurant Card 3 -->
+              <div class="col-12 col-sm-6 col-lg-4">
+                <div class="restaurant-card">
+                  <img src="./burger.jpeg" alt="Salmon Sushi Box">
+                  <div class="restaurant-info">
+                    <p class="dish-name">🍣 Salmon Sushi Box</p>
+                    <p class="restaurant-name">🏨 Tokyo House</p>
+                    <p class="time">⏰ 2:00 PM</p>
+                    <p class="offer">💸 ₹50 OFF</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Restaurant Card 4 -->
+              <div class="col-12 col-sm-6 col-lg-4">
+                <div class="restaurant-card">
+                  <img src="./momos.jpeg" alt="Veg Noodles">
+                  <div class="restaurant-info">
+                    <p class="dish-name">🍜 Veg Noodles</p>
+                    <p class="restaurant-name">🏨 Dragon Villa</p>
+                    <p class="time">⏰ 11:45 AM</p>
+                    <p class="offer">💸 Flat 30%</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Restaurant Card 5 -->
+              <div class="col-12 col-sm-6 col-lg-4">
+                <div class="restaurant-card">
+                  <img src="./onion.jpeg" alt="Crispy Fried Chicken">
+                  <div class="restaurant-info">
+                    <p class="dish-name">🍗 Crispy Fried Chicken</p>
+                    <p class="restaurant-name">🏨 Food Corner</p>
+                    <p class="time">⏰ 3:10 PM</p>
+                    <p class="offer">💸 ₹99 Deal</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Restaurant Card 6 -->
+              <div class="col-12 col-sm-6 col-lg-4">
+                <div class="restaurant-card">
+                  <img src="./somas.jpeg" alt="Cheese Sandwich">
+                  <div class="restaurant-info">
+                    <p class="dish-name">🥪 Cheese Sandwich</p>
+                    <p class="restaurant-name">🏨 Bread & Butter</p>
+                    <p class="time">⏰ 9:00 AM</p>
+                    <p class="offer">💸 Combo Offer</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Restaurant Card 7 -->
+              <div class="col-12 col-sm-6 col-lg-4">
+                <div class="restaurant-card">
+                  <img src="./pza.jpeg" alt="Paneer Butter Masala">
+                  <div class="restaurant-info">
+                    <p class="dish-name">🥘 Paneer Butter Masala</p>
+                    <p class="restaurant-name">🏨 Curry Palace</p>
+                    <p class="time">⏰ 8:20 PM</p>
+                    <p class="offer">💸 25% OFF</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Restaurant Card 8 -->
+              <div class="col-12 col-sm-6 col-lg-4">
+                <div class="restaurant-card">
+                  <img src="./j.jpeg" alt="Chocolate Cake Slice">
+                  <div class="restaurant-info">
+                    <p class="dish-name">🍰 Chocolate Cake Slice</p>
+                    <p class="restaurant-name">🏨 Sweet Cravings</p>
+                    <p class="time">⏰ 5:45 PM</p>
+                    <p class="offer">💸 ₹30 OFF</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Restaurant Card 9 -->
+              <div class="col-12 col-sm-6 col-lg-4">
+                <div class="restaurant-card">
+                  <img src="./c.jpeg" alt="White Sauce Pasta">
+                  <div class="restaurant-info">
+                    <p class="dish-name">🍝 White Sauce Pasta</p>
+                    <p class="restaurant-name">🏨 Italian Treats</p>
+                    <p class="time">⏰ 7:10 PM</p>
+                    <p class="offer">💸 Special Discount</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
